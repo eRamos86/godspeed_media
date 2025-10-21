@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database (we’ll handle this separately)
+*.sqlite3
+
+# Images (we’ll store in Cloudinary)
+pics/
